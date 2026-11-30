@@ -47,7 +47,7 @@ A target that is not listed is not contacted. Its ports are reported as `ERROR`.
 
 Exit code: `0` if no result is `ERROR`, `1` if at least one is, `2` for a usage or scope file problem.
 
-Each run that passes the argument and scope file checks writes an audit record to `audit.log`.
+Each run that passes the argument and scope file checks writes an audit record to `audit.log`. Records are kept for 365 days. The tool does not delete them; removing old records is the operator's task.
 
 ## Tests
 
